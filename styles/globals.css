@@ -1,0 +1,175 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* ========================
+   ROOT DESIGN TOKENS
+======================== */
+html {
+    scroll-behavior: smooth;
+  } 
+  
+:root {
+  /* Base Colors */
+  --background: #ffffff;
+  --foreground: #0f172a;
+
+  /* Brand Colors */
+  --primary: #8c2f2f;
+  --secondary: #123700;
+  --accent: #8a6a3e;
+
+  /* Muted */
+  --muted: #6b7280;
+  --border: #e5e7eb;
+
+  /* Typography */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* ========================
+   DARK MODE (optional)
+======================== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+
+    --border: #1f2937;
+  }
+}
+
+/* ========================
+   GLOBAL RESET / BASE
+======================== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* ========================
+   TYPOGRAPHY DEFAULTS
+======================== */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+}
+
+p {
+  color: var(--foreground);
+}
+
+small {
+  color: var(--muted);
+}
+
+/* ========================
+   TYPOGRAPHY UTILITIES
+======================== */
+.h1 {
+  font-size: 2.25rem;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .h1 {
+    font-size: 3.75rem;
+  }
+}
+
+.h2 {
+  font-size: 1.875rem;
+  line-height: 1.15;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .h2 {
+    font-size: 3rem;
+  }
+}
+
+.h3 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .h3 {
+    font-size: 1.875rem;
+  }
+}
+
+.body {
+  font-size: 1rem;
+  color: var(--foreground);
+}
+
+@media (min-width: 768px) {
+  .body {
+    font-size: 1.125rem;
+  }
+}
+
+.small {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+/* ========================
+   GLOBAL UTILITIES
+======================== */
+
+/* Spacing helpers */
+.gap-lg {
+  gap: 3rem;
+}
+
+.gap-md {
+  gap: 2rem;
+}
+
+.gap-sm {
+  gap: 1rem;
+}
+
+/* Section spacing */
+.section {
+  padding: 4rem 0;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 6rem 0;
+  }
+}
+
+/* Container */
+.container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* Divider */
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: var(--border);
+  margin: 3rem 0;
+}
